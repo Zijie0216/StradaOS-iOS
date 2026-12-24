@@ -1,0 +1,30 @@
+name: StradaOS
+options:
+  bundleIdPrefix: com.zijie0216
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  StradaOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: StradaOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zijie0216.stradaos
+        PRODUCT_NAME: StradaOS
+        INFOPLIST_KEY_CFBundleDisplayName: StradaOS
+        INFOPLIST_KEY_NSCameraUsageDescription: "StradaOS does not use the camera unless a future feature requires it."
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "StradaOS uses your location to show your position and driving information."
+        INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription: "StradaOS may use location in the background for supported navigation features."
+        INFOPLIST_KEY_UIBackgroundModes: "location"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
